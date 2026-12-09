@@ -8,13 +8,13 @@ ChatGPT、Codex 中文指南：Plus / Pro 订阅教程、国内充值方法、�
 
 本文以爱续费为例，介绍国内用户从选择套餐、提交订单到付款、查询订单的完整操作流程。
 
-**爱续费充值入口：https://cwx.aixufei.com**
+**爱续费充值入口：https://cwxaichong.com/**
 
 ## 一、进入爱续费网站
 
 首先打开爱续费官方网站：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 进入网站后，可以查看当前提供的 ChatGPT 相关商品。
 
@@ -42,7 +42,7 @@ ChatGPT、Codex 中文指南：Plus / Pro 订阅教程、国内充值方法、�
 
 爱续费入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ## 三、填写订单信息
 
@@ -149,7 +149,7 @@ ChatGPT、Codex 中文指南：Plus / Pro 订阅教程、国内充值方法、�
 
 **爱续费官方网站：**
 
-https://cwx.aixufei.com
+https://cwxaichong.com/
 
 进入网站后，根据页面提供的商品选择 ChatGPT Plus 或 Pro，确认商品说明、价格和支付方式，再按照订单页面提示完成操作。
 
@@ -207,7 +207,7 @@ https://cwx.aixufei.com
 
 如果你正在寻找国内 ChatGPT Plus、Pro 充值方式，可以直接访问：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 进入网站查看当前商品和支付方式，按照页面提示完成操作即可。
 
